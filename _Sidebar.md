@@ -1,0 +1,45 @@
+**Corinth Canal**
+
+[Home](Home)
+- [Overview](Overview)
+
+- [Overview](1-Overview)
+  - [Getting Started](1.1-Getting-Started)
+  - [Pipeline Architecture](1.2-Pipeline-Architecture)
+- [Core SNN Components](2-Core-SNN-Components)
+  - [Telemetry Encoding](2.1-Telemetry-Encoding)
+  - [GIF Hidden Layer (Funnel)](2.2-GIF-Hidden-Layer-Funnel)
+  - [Projector — Spike-to-Embedding](2.3-Projector-Spike-to-Embedding)
+- [MoE Router and Checkpoint Layer](3-MoE-Router-and-Checkpoint-Layer)
+  - [Router API](3.1-Router-API)
+  - [GGUF Checkpoint Parsing](3.2-GGUF-Checkpoint-Parsing)
+  - [Model-Family Adapters](3.3-Model-Family-Adapters)
+  - [Safetensors Inspection](3.4-Safetensors-Inspection)
+- [GPU Acceleration Layer](4-GPU-Acceleration-Layer)
+  - [GpuAccelerator and Wrappers](4.1-GpuAccelerator-and-Wrappers)
+  - [CUDA Kernels](4.2-CUDA-Kernels)
+  - [GPU Temporal Simulation](4.3-GPU-Temporal-Simulation)
+- [SAAQ Latent Calibration](5-SAAQ-Latent-Calibration)
+  - [SnnLatentCalibrator and Dual Calibrator](5.1-SnnLatentCalibrator-and-Dual-Calibrator)
+  - [SAAQ Formula Reference](5.2-SAAQ-Formula-Reference)
+  - [Validation Example and Artifacts](5.3-Validation-Example-and-Artifacts)
+- [Example Binaries and Support Infrastructure](6-Example-Binaries-and-Support-Infrastructure)
+  - [Support Library](6.1-Support-Library)
+  - [Observability Infrastructure](6.2-Observability-Infrastructure)
+  - [Example Binaries Reference](6.3-Example-Binaries-Reference)
+- [Model Lineup and Configuration](7-Model-Lineup-and-Configuration)
+  - [Local Model Configuration](7.1-Local-Model-Configuration)
+  - [Cloud Model Integration](7.2-Cloud-Model-Integration)
+- [CI/CD and Infrastructure](8-CICD-and-Infrastructure)
+  - [CPU CI Pipeline](8.1-CPU-CI-Pipeline)
+  - [GPU CI and Docker](8.2-GPU-CI-and-Docker)
+  - [CUDA Validation Ladder](8.3-CUDA-Validation-Ladder)
+- [Module Promotion and Project Governance](9-Module-Promotion-and-Project-Governance)
+  - [Promotion Rules and Module Status](9.1-Promotion-Rules-and-Module-Status)
+  - [Agent and Executor Tooling](9.2-Agent-and-Executor-Tooling)
+- [Glossary](10-Glossary)
+
+---
+*Devin DeepWiki `8e11dd68`*
+*Grok Build: Grok 4.5 (high)*
+*tip `cb57fce`*

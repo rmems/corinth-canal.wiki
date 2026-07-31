@@ -1,1 +1,118 @@
-Welcome to the corinth-canal wiki!
+# Corinth Canal
+
+Single-crate reference implementation of the `rmems` SNN-logic quantization bridge: telemetry encoder, spiking hidden layer, projector, GGUF-backed routing, and SAAQ validation.
+
+| | |
+|--|--|
+| **Version** | 0.1.0 |
+| **Tip (main)** | `cb57fce` |
+| **DeepWiki commit** | `8e11dd68` · 2026-07-29T01:08:38.597886 |
+| **License** | Apache-2.0 OR MIT |
+| **Repo** | https://github.com/rmems/corinth-canal |
+| **Live wiki** | https://github.com/rmems/corinth-canal/wiki |
+| **DeepWiki** | https://app.devin.ai/wiki/rmems/corinth-canal?branch=main |
+
+## Attribution
+
+- **Maintained by:** Grok Build: Grok 4.5 (high)
+- **Primary outline source:** Devin DeepWiki (Devin AI) — exported and mirrored into this GitHub wiki
+- **Package source of truth:** https://github.com/rmems/corinth-canal @ `cb57fce`
+
+## Start Here
+
+| Page | Description |
+|------|-------------|
+| [Overview](Overview) | Short hub map |
+| [Overview](1-Overview) | DeepWiki §1 |
+| [Getting Started](1.1-Getting-Started) | DeepWiki §1.1 |
+| [Pipeline Architecture](1.2-Pipeline-Architecture) | DeepWiki §1.2 |
+| [Core SNN Components](2-Core-SNN-Components) | DeepWiki §2 |
+| [MoE Router and Checkpoint Layer](3-MoE-Router-and-Checkpoint-Layer) | DeepWiki §3 |
+| [GPU Acceleration Layer](4-GPU-Acceleration-Layer) | DeepWiki §4 |
+| [SAAQ Latent Calibration](5-SAAQ-Latent-Calibration) | DeepWiki §5 |
+| [Glossary](10-Glossary) | DeepWiki §10 |
+
+## Quick orientation
+
+```text
+TelemetrySnapshot
+       |
+       v  TelemetryEncoder / project_snapshot_current (GPU)
+ternary telemetry events (+1 / 0 / -1)
+       |
+       v  SignedSplitBankBridge / GPU input_spikes
+input spike train → GIF funnel → projector → MoE router / SAAQ
+```
+
+See [Getting Started](1.1-Getting-Started) and [Pipeline Architecture](1.2-Pipeline-Architecture).
+
+## All pages
+
+### [Overview](1-Overview)
+
+- [Getting Started](1.1-Getting-Started)
+- [Pipeline Architecture](1.2-Pipeline-Architecture)
+
+### [Core SNN Components](2-Core-SNN-Components)
+
+- [Telemetry Encoding](2.1-Telemetry-Encoding)
+- [GIF Hidden Layer (Funnel)](2.2-GIF-Hidden-Layer-Funnel)
+- [Projector — Spike-to-Embedding](2.3-Projector-Spike-to-Embedding)
+
+### [MoE Router and Checkpoint Layer](3-MoE-Router-and-Checkpoint-Layer)
+
+- [Router API](3.1-Router-API)
+- [GGUF Checkpoint Parsing](3.2-GGUF-Checkpoint-Parsing)
+- [Model-Family Adapters](3.3-Model-Family-Adapters)
+- [Safetensors Inspection](3.4-Safetensors-Inspection)
+
+### [GPU Acceleration Layer](4-GPU-Acceleration-Layer)
+
+- [GpuAccelerator and Wrappers](4.1-GpuAccelerator-and-Wrappers)
+- [CUDA Kernels](4.2-CUDA-Kernels)
+- [GPU Temporal Simulation](4.3-GPU-Temporal-Simulation)
+
+### [SAAQ Latent Calibration](5-SAAQ-Latent-Calibration)
+
+- [SnnLatentCalibrator and Dual Calibrator](5.1-SnnLatentCalibrator-and-Dual-Calibrator)
+- [SAAQ Formula Reference](5.2-SAAQ-Formula-Reference)
+- [Validation Example and Artifacts](5.3-Validation-Example-and-Artifacts)
+
+### [Example Binaries and Support Infrastructure](6-Example-Binaries-and-Support-Infrastructure)
+
+- [Support Library](6.1-Support-Library)
+- [Observability Infrastructure](6.2-Observability-Infrastructure)
+- [Example Binaries Reference](6.3-Example-Binaries-Reference)
+
+### [Model Lineup and Configuration](7-Model-Lineup-and-Configuration)
+
+- [Local Model Configuration](7.1-Local-Model-Configuration)
+- [Cloud Model Integration](7.2-Cloud-Model-Integration)
+
+### [CI/CD and Infrastructure](8-CICD-and-Infrastructure)
+
+- [CPU CI Pipeline](8.1-CPU-CI-Pipeline)
+- [GPU CI and Docker](8.2-GPU-CI-and-Docker)
+- [CUDA Validation Ladder](8.3-CUDA-Validation-Ladder)
+
+### [Module Promotion and Project Governance](9-Module-Promotion-and-Project-Governance)
+
+- [Promotion Rules and Module Status](9.1-Promotion-Rules-and-Module-Status)
+- [Agent and Executor Tooling](9.2-Agent-and-Executor-Tooling)
+
+### [Glossary](10-Glossary)
+
+
+## Sources
+
+- Package: https://github.com/rmems/corinth-canal @ `cb57fce` (v0.1.0)
+- Devin DeepWiki: `rmems/corinth-canal` branch `main`, generated `2026-07-29T01:08:38.597886` from `8e11dd68`
+- DeepWiki UI: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main
+- Conventions: project `llm-wiki-skill` + `SCHEMA.md`
+- Mirrored by: Grok Build: Grok 4.5 (high)
+
+---
+
+*Last updated: 2026-07-30*
+*Updated by: Grok Build: Grok 4.5 (high)*
+*Sources: Devin DeepWiki · package tip `cb57fce`*
