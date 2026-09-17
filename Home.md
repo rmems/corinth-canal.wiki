@@ -116,4 +116,4 @@ See [Getting Started](1.1-Getting-Started) and [Pipeline Architecture](1.2-Pipel
 
 *Last updated: 2026-09-16*
 *Updated by: KAI (Muse) — wiki refresh 2026-09-16*
-*Sources: Devin DeepWiki · package tip `cb57fce`*
+*Sources: Devin DeepWiki · package tip `b5acf60`*

@@ -29,5 +29,5 @@ Single-crate reference implementation of the `rmems` SNN-logic quantization brid
 
 *Last updated: 2026-09-16*
 *Updated by: KAI (Muse) — wiki refresh 2026-09-16*
-*Sources: Devin DeepWiki (`8e11dd68`) · package tip `cb57fce`*
+*Sources: Devin DeepWiki (`8e11dd68`) · package tip `b5acf60`*
 *DeepWiki: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main*
