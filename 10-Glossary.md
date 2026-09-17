@@ -1,4 +1,4 @@
-<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  refreshed_by=KAI (Muse) 2026-09-16 -->
 
 # Glossary
 
@@ -29,7 +29,7 @@ This page provides definitions for codebase-specific terms, abbreviations, and d
 | **Funnel** | The Spiking Neural Network (SNN) hidden layer that processes telemetry into sparse spikes. | [src/lib.rs:80-83](https://github.com/rmems/corinth-canal/blob/main/src/lib.rs) |
 | **Projector** | A module that transforms sparse spike activity into a dense embedding vector. | [src/lib.rs:75-75](https://github.com/rmems/corinth-canal/blob/main/src/lib.rs) |
 | **Router** | The GGUF/Safetensors bridge that selects experts and weights based on the projector's output. | [src/moe/mod.rs:106-119](https://github.com/rmems/corinth-canal/blob/main/src/moe/mod.rs) |
-| **SAAQ** | Signal-to-Artifact Alignment Quantization (or Spiking Adaptive Activity Quantization). | [src/latent.rs:12-17](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs) |
+| **SAAQ** | Spiking Adaptive Activity Quantization — corinth-canal's own quantization research loop (a separate program from Spikenaut-SNN). | [src/latent.rs:12-17](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs) |
 
 **Sources:** [src/types.rs:69-75](https://github.com/rmems/corinth-canal/blob/main/src/types.rs), [src/lib.rs:80-83](https://github.com/rmems/corinth-canal/blob/main/src/lib.rs), [src/moe/mod.rs:106-119](https://github.com/rmems/corinth-canal/blob/main/src/moe/mod.rs), [src/latent.rs:12-17](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs)
 
@@ -144,7 +144,7 @@ graph LR
 
 ---
 
-*Last updated: 2026-07-30*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `cb57fce` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Updated by: KAI (Muse) — wiki refresh 2026-09-16*
+*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `b5acf60` (main @ 0.2.0)*
 *DeepWiki: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main*

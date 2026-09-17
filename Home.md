@@ -4,9 +4,10 @@ Single-crate reference implementation of the `rmems` SNN-logic quantization brid
 
 | | |
 |--|--|
-| **Version** | 0.1.0 |
-| **Tip (main)** | `cb57fce` |
+| **Version** | 0.2.0 |
+| **Tip (main)** | `b5acf60` |
 | **DeepWiki commit** | `8e11dd68` · 2026-07-29T01:08:38.597886 |
+| **Last refreshed** | 2026-09-16 (by KAI / Muse) |
 | **License** | Apache-2.0 OR MIT |
 | **Repo** | https://github.com/rmems/corinth-canal |
 | **Live wiki** | https://github.com/rmems/corinth-canal/wiki |
@@ -16,7 +17,7 @@ Single-crate reference implementation of the `rmems` SNN-logic quantization brid
 
 - **Maintained by:** Grok Build: Grok 4.5 (high)
 - **Primary outline source:** Devin DeepWiki (Devin AI) — exported and mirrored into this GitHub wiki
-- **Package source of truth:** https://github.com/rmems/corinth-canal @ `cb57fce`
+- **Package source of truth:** https://github.com/rmems/corinth-canal @ `b5acf60` (v0.2.0)
 
 ## Start Here
 
@@ -105,14 +106,14 @@ See [Getting Started](1.1-Getting-Started) and [Pipeline Architecture](1.2-Pipel
 
 ## Sources
 
-- Package: https://github.com/rmems/corinth-canal @ `cb57fce` (v0.1.0)
+- Package: https://github.com/rmems/corinth-canal @ `b5acf60` (v0.2.0) — refreshed 2026-09-16
 - Devin DeepWiki: `rmems/corinth-canal` branch `main`, generated `2026-07-29T01:08:38.597886` from `8e11dd68`
 - DeepWiki UI: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main
 - Conventions: project `llm-wiki-skill` + `SCHEMA.md`
-- Mirrored by: Grok Build: Grok 4.5 (high)
+- Refreshed: KAI (Muse), 2026-09-16, from main @ b5acf60 (v0.2.0)
 
 ---
 
-*Last updated: 2026-07-30*
-*Updated by: Grok Build: Grok 4.5 (high)*
+*Last updated: 2026-09-16*
+*Updated by: KAI (Muse) — wiki refresh 2026-09-16*
 *Sources: Devin DeepWiki · package tip `cb57fce`*

@@ -1,4 +1,4 @@
-<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  refreshed_by=KAI (Muse) 2026-09-16 -->
 
 # Module Promotion and Project Governance
 
@@ -9,7 +9,6 @@ The following files were used as context for generating this wiki page:
 
 - [.codacy/codacy.yaml](https://github.com/rmems/corinth-canal/blob/main/codacy/codacy.yaml)
 - [AGENTS.md](https://github.com/rmems/corinth-canal/blob/main/AGENTS.md)
-- [azure-pipelines.yml](https://github.com/rmems/corinth-canal/blob/main/azure-pipelines.yml)
 - [configs/model_adapter_configs.toml](https://github.com/rmems/corinth-canal/blob/main/configs/model_adapter_configs.toml)
 - [docs/MODULE_STATUS.md](https://github.com/rmems/corinth-canal/blob/main/docs/MODULE_STATUS.md)
 - [manifests/known_good_runs.md](https://github.com/rmems/corinth-canal/blob/main/manifests/known_good_runs.md)
@@ -103,7 +102,6 @@ The repository maintains several files to track the health and "proven" status o
 *   **`manifests/known_good_runs.md`**: A log of blessed run IDs, including the checkpoint slug, telemetry source, and SAAQ rule used [manifests/known_good_runs.md:1-16](https://github.com/rmems/corinth-canal/blob/main/manifests/known_good_runs.md). It tracks determinism status (e.g., `matched`) and repeat counts [manifests/known_good_runs.md:30-35](https://github.com/rmems/corinth-canal/blob/main/manifests/known_good_runs.md).
 *   **`docs/MODULE_STATUS.md`**: The human-readable source of truth for current module maturity, including known blockers like machine-local discovery roots or `build.rs` portability [docs/MODULE_STATUS.md:1-37](https://github.com/rmems/corinth-canal/blob/main/docs/MODULE_STATUS.md).
 *   **`configs/model_adapter_configs.toml`**: Static per-family metadata used by the matrix validator to verify policies for `router_policy`, `norm_policy`, and `expert_policy` [configs/model_adapter_configs.toml:1-19](https://github.com/rmems/corinth-canal/blob/main/configs/model_adapter_configs.toml).
-*   **`azure-pipelines.yml`**: Provides redundant CPU verification on self-hosted Linux for `main` branch pushes to ensure cross-environment stability [azure-pipelines.yml:1-32](https://github.com/rmems/corinth-canal/blob/main/azure-pipelines.yml).
 
 ## Agent and Executor Tooling
 
@@ -150,11 +148,11 @@ For details on the full agent ecosystem and configuration files, see [Agent and 
 - [Promotion Rules and Module Status](9.1-Promotion-Rules-and-Module-Status) — Detailed promotion criteria: router-family matrix green, dual-SAAQ parity, GPU determinism check, CSV schema freeze, and per-module status table (reference/stabilizing/proven/frozen).
 - [Agent and Executor Tooling](9.2-Agent-and-Executor-Tooling) — The approved agent ecosystem, including primary/fallback executors (Codex, Kilo, etc.), experimental tooling policies (Goose, Blocks), and the `.codex`/`.kilo` configuration files.
 
-Sources: [docs/PROMOTION_RULES.md:1-52](https://github.com/rmems/corinth-canal/blob/main/docs/PROMOTION_RULES.md), [AGENTS.md:1-101](https://github.com/rmems/corinth-canal/blob/main/AGENTS.md), [docs/MODULE_STATUS.md:1-37](https://github.com/rmems/corinth-canal/blob/main/docs/MODULE_STATUS.md), [manifests/known_good_runs.md:1-51](https://github.com/rmems/corinth-canal/blob/main/manifests/known_good_runs.md), [azure-pipelines.yml:1-125](https://github.com/rmems/corinth-canal/blob/main/azure-pipelines.yml)
+Sources: [docs/PROMOTION_RULES.md:1-52](https://github.com/rmems/corinth-canal/blob/main/docs/PROMOTION_RULES.md), [AGENTS.md:1-101](https://github.com/rmems/corinth-canal/blob/main/AGENTS.md), [docs/MODULE_STATUS.md:1-37](https://github.com/rmems/corinth-canal/blob/main/docs/MODULE_STATUS.md), [manifests/known_good_runs.md:1-51](https://github.com/rmems/corinth-canal/blob/main/manifests/known_good_runs.md)
 
 ---
 
-*Last updated: 2026-07-30*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `cb57fce` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Updated by: KAI (Muse) — wiki refresh 2026-09-16*
+*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `b5acf60` (main @ 0.2.0)*
 *DeepWiki: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main*

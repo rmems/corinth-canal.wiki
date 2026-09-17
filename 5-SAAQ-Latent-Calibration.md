@@ -1,4 +1,4 @@
-<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  refreshed_by=KAI (Muse) 2026-09-16 -->
 
 # SAAQ Latent Calibration
 
@@ -15,7 +15,7 @@ The following files were used as context for generating this wiki page:
 
 
 
-The **SAAQ (Signal-to-Artifact Alignment Quantization / Spiking Adaptive Activity Quantization)** system represents the final stage of the `corinth-canal` research loop. It transforms high-dimensional SNN activity—such as firing rates, membrane potential dynamics, and routing entropy—into a scalar control signal (`saaq_delta_q_target`). This signal is intended to guide the quantization and compression of Mixture-of-Experts (MoE) weights in a closed-loop adaptive system [src/latent.rs:12-32](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs).
+The **SAAQ (Spiking Adaptive Activity Quantization)** system represents the final stage of the `corinth-canal` research loop. It transforms high-dimensional SNN activity—such as firing rates, membrane potential dynamics, and routing entropy—into a scalar control signal (`saaq_delta_q_target`). This signal is intended to guide the quantization and compression of Mixture-of-Experts (MoE) weights in a closed-loop adaptive system [src/latent.rs:12-32](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs).
 
 ### Research Loop Overview
 
@@ -115,7 +115,7 @@ classDiagram
 
 ---
 
-*Last updated: 2026-07-30*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `cb57fce` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Updated by: KAI (Muse) — wiki refresh 2026-09-16*
+*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `b5acf60` (main @ 0.2.0)*
 *DeepWiki: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main*

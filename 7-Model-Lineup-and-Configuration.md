@@ -1,4 +1,4 @@
-<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  refreshed_by=KAI (Muse) 2026-09-16 -->
 
 # Model Lineup and Configuration
 
@@ -7,7 +7,7 @@
 
 The following files were used as context for generating this wiki page:
 
-- [configs/local_gguf_lineup.toml](https://github.com/rmems/corinth-canal/blob/main/configs/local_gguf_lineup.toml)
+- [configs/local_gguf_lineup.template.toml](https://github.com/rmems/corinth-canal/blob/main/configs/local_gguf_lineup.template.toml)
 - [configs/local_safetensors_lineup.template.toml](https://github.com/rmems/corinth-canal/blob/main/configs/local_safetensors_lineup.template.toml)
 - [configs/saaq_cloud_lineup.toml](https://github.com/rmems/corinth-canal/blob/main/configs/saaq_cloud_lineup.toml)
 - [docs/model_lineup.md](https://github.com/rmems/corinth-canal/blob/main/docs/model_lineup.md)
@@ -24,7 +24,7 @@ Model management is partitioned by the execution environment and file format. Ea
 
 | Category | Format | Config File | Primary Use Case |
 | :--- | :--- | :--- | :--- |
-| **Local GGUF** | `.gguf` | `configs/local_gguf_lineup.toml` | Local SAAQ calibration and SNN-logic research. |
+| **Local GGUF** | `.gguf` | `configs/local_gguf_lineup.template.toml` | Local SAAQ calibration and SNN-logic research. |
 | **Local Safetensors** | `.safetensors` | `configs/safetensors_lineup.toml` | Manifest generation and architectural inspection. |
 | **Cloud Models** | API/Remote | `configs/saaq_cloud_lineup.toml` | Large-scale MoE validation via Dioscuri-Cloud. |
 
@@ -47,7 +47,7 @@ graph TD
         F["CloudModelSpec"]
         G["ModelAdapter"]
         H["ValidationModelSpec"]
-        I["local_gguf_lineup.toml"]
+        I["local_gguf_lineup.template.toml"]
         J["matrix.toml"]
     end
 
@@ -59,7 +59,7 @@ graph TD
     G --- H
     J --- G
 ```
-Sources: [configs/local_gguf_lineup.toml:8-11](https://github.com/rmems/corinth-canal/blob/main/configs/local_gguf_lineup.toml), [configs/saaq_cloud_lineup.toml:43-52](https://github.com/rmems/corinth-canal/blob/main/configs/saaq_cloud_lineup.toml)
+Sources: [configs/local_gguf_lineup.template.toml:8-11](https://github.com/rmems/corinth-canal/blob/main/configs/local_gguf_lineup.template.toml), [configs/saaq_cloud_lineup.toml:43-52](https://github.com/rmems/corinth-canal/blob/main/configs/saaq_cloud_lineup.toml)
 
 ---
 
@@ -67,14 +67,14 @@ Sources: [configs/local_gguf_lineup.toml:8-11](https://github.com/rmems/corinth-
 
 Local models are primarily managed as GGUF files or Safetensors shards. GGUF models are used for active SNN routing simulation, while Safetensors support is focused on manifest generation and structural verification.
 
-*   **GGUF Lineup**: Defined in `configs/local_gguf_lineup.toml`. It maps slugs like `zaya1_8b_q8_0` to absolute filesystem paths [configs/local_gguf_lineup.toml:8-11](https://github.com/rmems/corinth-canal/blob/main/configs/local_gguf_lineup.toml).
+*   **GGUF Lineup**: Defined in `configs/local_gguf_lineup.template.toml`. It maps slugs like `zaya1_8b_q8_0` to absolute filesystem paths [configs/local_gguf_lineup.template.toml:8-11](https://github.com/rmems/corinth-canal/blob/main/configs/local_gguf_lineup.template.toml).
 *   **Safetensors Lineup**: Managed via a template system (`configs/local_safetensors_lineup.template.toml`). Users copy this to a gitignored `safetensors_lineup.toml` to define local paths for multi-shard models like `OLMoE-1B-7B` [configs/local_safetensors_lineup.template.toml:26-31](https://github.com/rmems/corinth-canal/blob/main/configs/local_safetensors_lineup.template.toml).
-*   **Discovery Roots**: Conventionally, models are stored in `~/.models/gguf/` or `~/Downloads/SNN_Quantization/` [configs/local_gguf_lineup.toml:6-30](https://github.com/rmems/corinth-canal/blob/main/configs/local_gguf_lineup.toml).
+*   **Discovery Roots**: Conventionally, models are stored in `~/.models/gguf/` or `~/Downloads/SNN_Quantization/` [configs/local_gguf_lineup.template.toml:6-30](https://github.com/rmems/corinth-canal/blob/main/configs/local_gguf_lineup.template.toml).
 *   **Family Classification**: Supported families include `olmoe`, `qwen3_moe`, `gemma4`, `deepseek2`, `llama_moe`, `zaya`, `glm4`, and others [configs/local_safetensors_lineup.template.toml:15-18](https://github.com/rmems/corinth-canal/blob/main/configs/local_safetensors_lineup.template.toml).
 
 For detailed setup of local paths and adapter mappings, see **[Local Model Configuration](7.1-Local-Model-Configuration)**.
 
-Sources: [configs/local_gguf_lineup.toml:1-55](https://github.com/rmems/corinth-canal/blob/main/configs/local_gguf_lineup.toml), [configs/local_safetensors_lineup.template.toml:1-80](https://github.com/rmems/corinth-canal/blob/main/configs/local_safetensors_lineup.template.toml)
+Sources: [configs/local_gguf_lineup.template.toml:1-55](https://github.com/rmems/corinth-canal/blob/main/configs/local_gguf_lineup.template.toml), [configs/local_safetensors_lineup.template.toml:1-80](https://github.com/rmems/corinth-canal/blob/main/configs/local_safetensors_lineup.template.toml)
 
 ---
 
@@ -117,7 +117,7 @@ Sources: [configs/local_safetensors_lineup.template.toml:8-11](https://github.co
 
 ---
 
-*Last updated: 2026-07-30*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `cb57fce` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Updated by: KAI (Muse) — wiki refresh 2026-09-16*
+*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `b5acf60` (main @ 0.2.0)*
 *DeepWiki: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main*

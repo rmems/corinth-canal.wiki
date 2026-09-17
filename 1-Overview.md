@@ -1,4 +1,4 @@
-<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  refreshed_by=KAI (Muse) 2026-09-16 -->
 
 # Overview
 
@@ -18,7 +18,7 @@ The following files were used as context for generating this wiki page:
 
 `corinth-canal` is the single-crate reference implementation of the `rmems` SNN-logic quantization bridge. It serves as the primary research environment for mapping high-frequency hardware telemetry to Mixture-of-Experts (MoE) routing decisions through a Spiking Neural Network (SNN) pipeline [README.md:1-12](https://github.com/rmems/corinth-canal/blob/main/README.md), [docs/ARCHITECTURE.md:1-7](https://github.com/rmems/corinth-canal/blob/main/docs/ARCHITECTURE.md).
 
-The project integrates telemetry encoding, a Generalized Integrate-and-Fire (GIF) hidden layer, spike-to-embedding projection, and a GGUF-backed routing bridge into a unified validation loop known as the SAAQ (Signal-to-Artifact Alignment Quantization) research path [README.md:10-14](https://github.com/rmems/corinth-canal/blob/main/README.md), [docs/ARCHITECTURE.md:29-30](https://github.com/rmems/corinth-canal/blob/main/docs/ARCHITECTURE.md).
+The project integrates telemetry encoding, a Generalized Integrate-and-Fire (GIF) hidden layer, spike-to-embedding projection, and a GGUF-backed routing bridge into a unified validation loop known as the SAAQ (Spiking Adaptive Activity Quantization) research path [README.md:10-14](https://github.com/rmems/corinth-canal/blob/main/README.md), [docs/ARCHITECTURE.md:29-30](https://github.com/rmems/corinth-canal/blob/main/docs/ARCHITECTURE.md).
 
 ### The End-to-End Pipeline
 
@@ -69,7 +69,7 @@ graph TD
 *   **GIF Hidden Layer:** A funnel layer implementing the Generalized Integrate-and-Fire model with adaptive thresholds [docs/ARCHITECTURE.md:42-43](https://github.com/rmems/corinth-canal/blob/main/docs/ARCHITECTURE.md).
 *   **Projector:** Converts sparse spiking activity into a dense 2048-dimensional embedding (`EMBEDDING_DIM`) using modes like `RateSum`, `TemporalHistogram`, `MembraneSnapshot`, or `SpikingTernary` [README.md:83-89](https://github.com/rmems/corinth-canal/blob/main/README.md), [docs/ARCHITECTURE.md:23-24](https://github.com/rmems/corinth-canal/blob/main/docs/ARCHITECTURE.md).
 *   **Router:** A GGUF-backed bridge that parses model checkpoints, resolves `ModelFamily` (e.g., `Olmoe`, `Qwen3Moe`, `DeepSeek2`, `Gemma4`, `LlamaMoe`, `Zaya`, `Glm4`), and selects experts based on the projected SNN embedding [README.md:52-72](https://github.com/rmems/corinth-canal/blob/main/README.md), [docs/ARCHITECTURE.md:122-146](https://github.com/rmems/corinth-canal/blob/main/docs/ARCHITECTURE.md).
-*   **SAAQ Calibration:** The Signal-to-Artifact Alignment Quantization loop that evaluates latent trajectories using rules like `SaaqV1_5SqrtRate` or `LegacyV1_0` and emits telemetry for research analysis [README.md:106-110](https://github.com/rmems/corinth-canal/blob/main/README.md), [docs/RUN_PROFILES.md:46-52](https://github.com/rmems/corinth-canal/blob/main/docs/RUN_PROFILES.md).
+*   **SAAQ Calibration:** The Spiking Adaptive Activity Quantization loop that evaluates latent trajectories using rules like `SaaqV1_5SqrtRate` or `LegacyV1_0` and emits telemetry for research analysis [README.md:106-110](https://github.com/rmems/corinth-canal/blob/main/README.md), [docs/RUN_PROFILES.md:46-52](https://github.com/rmems/corinth-canal/blob/main/docs/RUN_PROFILES.md).
 
 ### System Architecture
 
@@ -125,7 +125,7 @@ For the current status of specific modules, see `docs/MODULE_STATUS.md` and the 
 
 ---
 
-*Last updated: 2026-07-30*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `cb57fce` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Updated by: KAI (Muse) — wiki refresh 2026-09-16*
+*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `b5acf60` (main @ 0.2.0)*
 *DeepWiki: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main*

@@ -5,7 +5,7 @@ Hub map for the **corinth-canal** GitHub wiki.
 | | |
 |--|--|
 | **Repo** | https://github.com/rmems/corinth-canal |
-| **Package tip** | `cb57fce` (v0.1.0) |
+| **Package tip** | `b5acf60` (v0.2.0) |
 | **DeepWiki** | [Devin DeepWiki](https://app.devin.ai/wiki/rmems/corinth-canal?branch=main) @ `8e11dd68` |
 | **Maintained by** | Grok Build: Grok 4.5 (high) |
 
@@ -27,7 +27,7 @@ Single-crate reference implementation of the `rmems` SNN-logic quantization brid
 
 ---
 
-*Last updated: 2026-07-30*
-*Updated by: Grok Build: Grok 4.5 (high)*
+*Last updated: 2026-09-16*
+*Updated by: KAI (Muse) — wiki refresh 2026-09-16*
 *Sources: Devin DeepWiki (`8e11dd68`) · package tip `cb57fce`*
 *DeepWiki: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main*

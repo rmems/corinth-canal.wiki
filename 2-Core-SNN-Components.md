@@ -1,4 +1,4 @@
-<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- DeepWiki source=rmems/corinth-canal branch=main locale=en commit=8e11dd68 generated_at=2026-07-29T01:08:38.597886  refreshed_by=KAI (Muse) 2026-09-16 -->
 
 # Core SNN Components
 
@@ -28,7 +28,7 @@ The SNN pipeline follows a "Funnel" architecture, narrowing raw telemetry data t
 2.  **Input Bridge**: Expansion of ternary events into binary spike trains across a spatial bank using `SignedSplitBankBridge` [src/funnel.rs:33-72](https://github.com/rmems/corinth-canal/blob/main/src/funnel.rs).
 3.  **Hidden Layer**: Processing spikes through a `SparseGifHiddenLayer` population using Generalized Integrate-and-Fire (GIF) dynamics [src/funnel.rs:74-85](https://github.com/rmems/corinth-canal/blob/main/src/funnel.rs).
 4.  **Projection**: Mapping sparse hidden activity to a dense `EMBEDDING_DIM` (2048) vector for the `Router` [src/projector.rs:2-7](https://github.com/rmems/corinth-canal/blob/main/src/projector.rs), [src/types.rs:29-29](https://github.com/rmems/corinth-canal/blob/main/src/types.rs).
-5.  **Latent Calibration**: Monitoring SNN health and signal-to-artifact alignment via `SnnLatentCalibrator` and SAAQ rules [src/latent.rs:46-52](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs), [src/latent.rs:73-131](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs).
+5.  **Latent Calibration**: Monitoring SNN health and signal-to-activity alignment via `SnnLatentCalibrator` and SAAQ rules [src/latent.rs:46-52](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs), [src/latent.rs:73-131](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs).
 
 ### SNN Data Flow Diagram
 
@@ -136,7 +136,7 @@ Sources: [src/lib.rs:13-32](https://github.com/rmems/corinth-canal/blob/main/src
 
 ---
 
-*Last updated: 2026-07-30*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `cb57fce` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Updated by: KAI (Muse) — wiki refresh 2026-09-16*
+*Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `b5acf60` (main @ 0.2.0)*
 *DeepWiki: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main*
