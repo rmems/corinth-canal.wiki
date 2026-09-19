@@ -1,5 +1,7 @@
 # Corinth Canal
 
+[![DeepWiki](https://deepwiki.com/badge.svg)](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/corinth-canal?branch=main)
+
 Single-crate reference implementation of the `rmems` SNN-logic quantization bridge: telemetry encoder, spiking hidden layer, projector, GGUF-backed routing, and SAAQ validation.
 
 | | |
