@@ -152,3 +152,9 @@ graph LR
 *Updated by: KAI (Muse) — wiki refresh 2026-09-16*
 *Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `b5acf60` (main @ 0.2.0)*
 *DeepWiki: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main*
+
+## Python benchmark harness (`benchmarks/`)
+
+A thin, dependency-light Python package (`corinth-canal-benchmarks` 0.2.0, `requires-python >= 3.11`, `dependencies = []`) holds the inference-backend adapters used to benchmark checkpoints: `ModelAdapter` (abstract), `MockModelAdapter`, `LlamaCppAdapter` (shells out to `llama-cli`, default 600 s timeout), `VllmAdapter`, and `HuggingFaceAdapter`. The runtimes are optional extras (`llama-cpp`, `vllm`, `huggingface`) imported lazily inside each adapter, so importing `benchmarks` is safe in CPU-only CI. CI runs `ruff check benchmarks` and `python -m unittest discover -s benchmarks/tests -v`; `just test` runs the same unit tests.
+
+*Refreshed: October 14, 2026 · Wiki Keeper (Grok Bot) · Code reference: `ee6bddf` (main)*
