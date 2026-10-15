@@ -144,3 +144,5 @@ Sources: [src/gpu/wrappers/accelerator.rs:67-86](https://github.com/rmems/corint
 *Updated by: KAI (Muse) — wiki refresh 2026-09-16*
 *Sources: Devin DeepWiki (`rmems/corinth-canal` @ `8e11dd68`, generated 2026-07-29T01:08:38.597886) · package tip `b5acf60` (main @ 0.2.0)*
 *DeepWiki: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main*
+
+*Refreshed: October 14, 2026 · Wiki Keeper (Grok Bot) · Code reference: `ee6bddf` (main)*
