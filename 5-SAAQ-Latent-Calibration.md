@@ -121,3 +121,17 @@ classDiagram
 *DeepWiki: https://app.devin.ai/wiki/rmems/corinth-canal?branch=main*
 
 *Refreshed: October 14, 2026 · Wiki Keeper (Grok Bot) · Code reference: `ee6bddf` (main)*
+
+
+## Closed loop: SAAQ τ-map exporter (#217)
+
+`src/latent.rs` now consumes `saaq_delta_q_target`, which was previously telemetry-only. It treats the target as a desired sparsity fraction and maps it to a `gif_threshold` piecewise-linearly through `SAAQ_TAU_ANCHORS` (sparsity → threshold: 0.0→0.05, 0.25→0.31, 0.50→0.65, 0.75→1.12, 0.90→1.63, 0.95→1.97), clamped to `[0.05, 1.97]`; non-finite inputs fall back to 0.65. `SaaqTauMap` / `SaaqTauMapEntry` (`pattern`, `gif_threshold`, optional `tier`, optional `saaq_delta_q_target`) and `write_saaq_tau_map` emit a `corinth-canal/saaq-tau-map` version 1 JSON that grok-ozempic loads with `--saaq-tau-map`. corinth-canal only proposes τ values; grok-ozempic's manifest precedence decides what is applied.
+
+```mermaid
+flowchart LR
+    T[saaq_delta_q_target] --> M[SAAQ_TAU_ANCHORS<br/>piecewise-linear, clamped 0.05 to 1.97]
+    M --> E[SaaqTauMapEntry per tensor pattern]
+    E --> W[write_saaq_tau_map]
+    W --> J[corinth-canal/saaq-tau-map v1 JSON]
+    J --> G[grok-ozempic --saaq-tau-map<br/>precision::resolve_threshold]
+```

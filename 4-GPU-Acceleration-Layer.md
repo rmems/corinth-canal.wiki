@@ -17,6 +17,8 @@ The following files were used as context for generating this wiki page:
 
 The GPU Acceleration Layer provides the high-performance CUDA-backed execution path for the `corinth-canal` SNN simulation. It manages the lifecycle of GPU resources, from CUDA context initialization and memory management to the execution of optimized neuro-spike kernels. This layer is specifically optimized for the `sm_120` (Blackwell / RTX 5080) architecture but maintains compatibility through PTX JIT fallbacks and a robust "stub" mode for CPU-only environments [src/gpu/wrappers/accelerator.rs:8-11](https://github.com/rmems/corinth-canal/blob/main/src/gpu/wrappers/accelerator.rs).
 
+> **Build modes (since #218).** `--no-default-features` is the CPU-only build (no `gpu`/`model` modules). The default `cuda` feature compiles `src/gpu/kernels/*.cu` to `sm_120` fatbins plus the `myelin_shim` object and fails if `nvcc` is missing. `gpu-stub` (implies `cuda`) always takes the stub path (empty fatbins and a failing shim, even when `nvcc` is installed), so the API type-checks but `GpuAccelerator::is_ready()` is false. It is neither CUDA parity nor a no-CUDA build (`cust_raw` still requires a CUDA library layout); `tests/feature_contract.rs` pins the contract.
+
 ### System Overview: Natural Language to Code Entity Space
 
 The following diagram illustrates how high-level GPU concepts map to specific entities within the codebase.
