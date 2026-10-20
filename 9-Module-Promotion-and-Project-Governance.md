@@ -60,13 +60,13 @@ graph TD
         GGUF["src/moe/gguf/"]
     end
 
-    subgraph "TargetRepositorySpace (rmems-*) "
+    subgraph "TargetRepositorySpace"
         R_MODEL["rmems-model"]
         R_MOE["rmems-moe"]
         R_GPU["rmems-gpu"]
         R_LATENT["rmems-latent"]
         R_PROJ["rmems-projector"]
-        R_FUNNEL["rmems-funnel"]
+        R_FUNNEL["Limen-Neural/neuromod (SparseGifHiddenLayer only, #157)"]
     end
 
     CORE -- "Current Status" --> REF

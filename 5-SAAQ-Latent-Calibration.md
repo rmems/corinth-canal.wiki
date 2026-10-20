@@ -100,16 +100,16 @@ classDiagram
     class SnnLatentCsvExporter {
         +write_row(SnnLatentSnapshot)
     }
-    class "latent_telemetry.csv" as LatentCSV {
+    class LatentCSV["latent_telemetry.csv"] {
         <<artifact>>
-        column: "avg_pop_firing_rate_hz"
-        column: "saaq_delta_q_target"
-        column: "saaq_delta_q_v15_target"
-        column: "routing_entropy"
+        +avg_pop_firing_rate_hz
+        +saaq_delta_q_target
+        +saaq_delta_q_v15_target
+        +routing_entropy
     }
 
-    SnnLatentSnapshot --> SnnLatentCsvExporter : "serialized_by"
-    SnnLatentCsvExporter --> LatentCSV : "writes_to"
+    SnnLatentSnapshot --> SnnLatentCsvExporter : serialized_by
+    SnnLatentCsvExporter --> LatentCSV : writes_to
 ```
 **Sources:** [src/latent.rs:20-43](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs), [src/latent.rs:149-156](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs), [src/latent.rs:158-178](https://github.com/rmems/corinth-canal/blob/main/src/latent.rs)
 

@@ -35,7 +35,7 @@ The following diagram illustrates how environment-level configurations map to in
 **Support Logic Flow**
 ```mermaid
 graph TD
-    [".env.local / Environment Variables"] -- "RunConfig::from_env" --> CFG["RunConfig (Struct)"]
+    N00eec6[".env.local / Environment Variables"] -- "RunConfig::from_env" --> CFG["RunConfig (Struct)"]
     CFG -- "Precedence Logic" --> DISCO["resolve_validation_models()"]
     DISCO -- "Loads" --> VMS["ValidationModelSpec"]
     CFG -- "Source Selection" --> TEL["resolve_telemetry_source()"]
@@ -80,7 +80,7 @@ graph LR
         SD["SafeDiagnosticData"]
     end
     
-    SD -.->| "Merge" | ODD
+    SD -.->|"Merge"| ODD
 ```
 Sources: [examples/support/observability.rs:71-78](https://github.com/rmems/corinth-canal/blob/main/examples/support/observability.rs), [examples/support/observability.rs:97-117](https://github.com/rmems/corinth-canal/blob/main/examples/support/observability.rs), [examples/support/observability.rs:159-165](https://github.com/rmems/corinth-canal/blob/main/examples/support/observability.rs)
 
