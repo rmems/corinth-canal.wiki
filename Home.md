@@ -7,19 +7,19 @@ Single-crate reference implementation of the `rmems` SNN-logic quantization brid
 | | |
 |--|--|
 | **Version** | 0.2.0 |
-| **Tip (main)** | `b5acf60` |
-| **DeepWiki commit** | `8e11dd68` · 2026-07-29T01:08:38.597886 |
-| **Last refreshed** | 2026-09-16 (by KAI / Muse) |
+| **Pipeline sources checked at** | [`0a49dc1`](https://github.com/rmems/corinth-canal/commit/0a49dc110f7cfcbb0e4ffd2ca622bc34295c915e) |
+| **Original DeepWiki export** | `8e11dd68` · 2026-07-29T01:08:38.597886 |
+| **Pipeline overview refreshed** | 2026-11-29 |
 | **License** | Apache-2.0 OR MIT |
 | **Repo** | https://github.com/rmems/corinth-canal |
 | **Live wiki** | https://github.com/rmems/corinth-canal/wiki |
-| **DeepWiki** | https://app.devin.ai/wiki/rmems/corinth-canal?branch=main |
+| **DeepWiki** | [Public index](https://deepwiki.com/rmems/corinth-canal) |
 
 ## Attribution
 
 - **Maintained by:** Grok Build: Grok 4.5 (high)
 - **Primary outline source:** Devin DeepWiki (Devin AI) — exported and mirrored into this GitHub wiki
-- **Package source of truth:** https://github.com/rmems/corinth-canal @ `b5acf60` (v0.2.0)
+- **Package revision used for the original outline:** https://github.com/rmems/corinth-canal @ `b5acf60` (v0.2.0)
 
 ## Start Here
 
@@ -48,6 +48,17 @@ input spike train → GIF funnel → projector → MoE router / SAAQ
 ```
 
 See [Getting Started](1.1-Getting-Started) and [Pipeline Architecture](1.2-Pipeline-Architecture).
+
+## Read the pipeline by stage
+
+| Stage | Where to look |
+|-------|---------------|
+| Telemetry and CPU funnel | [Telemetry Encoding](2.1-Telemetry-Encoding) and [GIF Hidden Layer](2.2-GIF-Hidden-Layer-Funnel) cover `TelemetryEncoder`, the signed split-bank bridge, and the sparse GIF layer. See [`src/telemetry.rs`](https://github.com/rmems/corinth-canal/blob/0a49dc110f7cfcbb0e4ffd2ca622bc34295c915e/src/telemetry.rs) and [`src/funnel.rs`](https://github.com/rmems/corinth-canal/blob/0a49dc110f7cfcbb0e4ffd2ca622bc34295c915e/src/funnel.rs). |
+| GPU temporal path | [GPU Temporal Simulation](4.3-GPU-Temporal-Simulation) follows `project_snapshot_current`, the `input_spikes` buffer, and `gif_step_weighted_tick`. The [crate overview](https://github.com/rmems/corinth-canal/blob/0a49dc110f7cfcbb0e4ffd2ca622bc34295c915e/src/lib.rs) maps these stages to their CPU counterparts. |
+| Embedding and routing | The [projector](2.3-Projector-Spike-to-Embedding) maps hidden-layer activity to a 2,048-dimensional embedding. The [router](3.1-Router-API) selects experts and emits weights and routed hidden state. See [`src/projector.rs`](https://github.com/rmems/corinth-canal/blob/0a49dc110f7cfcbb0e4ffd2ca622bc34295c915e/src/projector.rs) and [`src/moe/routing.rs`](https://github.com/rmems/corinth-canal/blob/0a49dc110f7cfcbb0e4ffd2ca622bc34295c915e/src/moe/routing.rs). |
+| Latent calibration | [SAAQ Latent Calibration](5-SAAQ-Latent-Calibration) covers legacy and v1.5 updates over pipeline activity and routing output, plus the latent CSV export. See [`src/latent.rs`](https://github.com/rmems/corinth-canal/blob/0a49dc110f7cfcbb0e4ffd2ca622bc34295c915e/src/latent.rs). |
+
+[DeepWiki pipeline walkthrough](https://deepwiki.com/search/efc78722-32db-4c88-a7bf-40f709c6979c)
 
 ## All pages
 
@@ -116,6 +127,6 @@ See [Getting Started](1.1-Getting-Started) and [Pipeline Architecture](1.2-Pipel
 
 ---
 
-*Last updated: 2026-09-16*
+*Original outline refresh: 2026-09-16*
 *Updated by: KAI (Muse) — wiki refresh 2026-09-16*
 *Sources: Devin DeepWiki · package tip `b5acf60`*
