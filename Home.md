@@ -1,5 +1,9 @@
 # Corinth Canal
 
+![Two distinct streams of colored pulses crossing a narrow engineered canal lock and leaving as a single orderly stream](assets/wiki-cover.png)
+
+*Wiki cover illustration by Codex (OpenAI).*
+
 [![DeepWiki](https://deepwiki.com/badge.svg)](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/corinth-canal?branch=main)
 
 Single-crate reference implementation of the `rmems` SNN-logic quantization bridge: telemetry encoder, spiking hidden layer, projector, GGUF-backed routing, and SAAQ validation.
@@ -115,7 +119,6 @@ See [Getting Started](1.1-Getting-Started) and [Pipeline Architecture](1.2-Pipel
 - [Agent and Executor Tooling](9.2-Agent-and-Executor-Tooling)
 
 ### [Glossary](10-Glossary)
-
 
 ## Sources
 
